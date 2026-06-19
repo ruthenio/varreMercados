@@ -1,0 +1,7 @@
+firecrawl-py==1.10.0
+SQLAlchemy==2.0.36
+psycopg2-binary==2.9.10
+python-dotenv==1.0.1
+PyYAML==6.0.2
+anthropic==0.40.0
+requests==2.32.3

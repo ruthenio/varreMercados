@@ -1,0 +1,38 @@
+stores:
+  - chain: atacadao
+    name: "Atacadão Fortaleza Aeroporto"
+    address: "Av. Senador Carlos Jereissati, 3001 - Serrinha, Fortaleza - CE, 60741-215"
+    postal_code: "60741215"
+    base_url: "https://www.atacadao.com.br/"
+
+  - chain: atacadao
+    name: "Atacadão Fortaleza Osório"
+    address: "Av. General Osório de Paiva, 6297 - Canindezinho, Fortaleza - CE, 60732-142"
+    postal_code: "60732142"
+    base_url: "https://www.atacadao.com.br/"
+
+  - chain: atacadao
+    name: "Atacadão Fortaleza Fátima"
+    address: "Av. Luciano Carneiro, 1131 - Parreão, Fortaleza - CE, 60410-335"
+    postal_code: "60410335"
+    base_url: "https://www.atacadao.com.br/"
+
+  - chain: atacadao
+    name: "Atacadão Fortaleza Maraponga 24hrs"
+    address: "Av. Godofredo Maciel, 3190 - Maraponga, Fortaleza - CE, 60710-684"
+    postal_code: "60710684"
+    base_url: "https://www.atacadao.com.br/"
+
+  - chain: assai
+    name: "Assaí Cais do Porto"
+    store_slug: "assai-cais-do-porto"
+    base_url: "https://www.assai.com.br/ofertas/ceara/assai-cais-do-porto"
+    estado_value: "5"   # Ceará, no <select class="estado">
+    loja_value: "38"    # "Assaí Cais do Porto", no <select class="loja">
+
+  - chain: assai
+    name: "Assaí Bezerra de Menezes"
+    store_slug: "assai-bezerra-m-fortaleza"
+    base_url: "https://www.assai.com.br/ofertas/ceara/assai-bezerra-m-fortaleza"
+    estado_value: "5"   # Ceará
+    loja_value: "37"    # "Assaí Bezerra M (Fortaleza)"
